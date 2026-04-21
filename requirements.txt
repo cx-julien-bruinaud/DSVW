@@ -1,2 +1,2 @@
-lxml==4.5.2
+lxml==6.1.0
 pulp-smash
